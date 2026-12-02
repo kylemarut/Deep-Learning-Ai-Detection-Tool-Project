@@ -5,7 +5,7 @@ Binary classification of Python source code as either **human-written** or
 model on the [HumanVSAI_CodeDataset](https://doi.org/10.17632/kjh95n54f8.1).
 
 **Team:** Sayam Gupta, Kyle Marut, Karthik Thota, Aria Varwig.
-
+Project Report can be found here: https://docs.google.com/document/d/1OY28DFVRuXLm9Ar253_qF1f1ZE1IFsRGzGnMOnhyUOU/edit?usp=sharing
 ---
 
 ## Project layout
